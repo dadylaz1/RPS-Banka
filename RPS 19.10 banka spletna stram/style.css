@@ -217,3 +217,11 @@ h3,
   border-color: var(--zlata);
   box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.25);
 }
+
+.glasba-gumb {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1050;
+  box-shadow: 0 3px 14px rgba(18, 49, 92, 0.2);
+}
